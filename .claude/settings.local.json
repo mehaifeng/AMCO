@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"E:\\\\Sources\\\\BoyuPreResearch\\\\LabelInspectionPoC\\\\bin\\\\x64\\\\Debug\\\\net10.0-windows\\\\*.dll\" /b)",
+      "Bash(where /r C:Users PaddleOCR.dll)",
+      "Bash(cmd /c \"dir /s /b %USERPROFILE%\\\\.nuget\\\\packages\\\\paddleocrsharp\\\\*.dll 2>nul\")",
+      "Bash(powershell -Command:*)"
+    ]
+  }
+}
